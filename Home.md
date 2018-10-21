@@ -12,6 +12,6 @@ contains stl files for d3dps printing challenges
 ### 004
 [004: Velocity Paint a Vase by Levi](https://github.com/CareFudundae/d3dps/blob/master/assigned_challenges/004_levis_smooth_vase.stl)
 ### 005: support generation
-[D20](https://github.com/CareFudundae/d3dps/blob/master/assigned_challenges/005_d20-whole-nums.stl)
-[definitely a pyramid](https://github.com/CareFudundae/d3dps/blob/master/assigned_challenges/005_definitely%20a%20pyramid.stl)
-[sphere](https://github.com/CareFudundae/d3dps/blob/master/assigned_challenges/005_sphere.stl)
+[D20](https://github.com/CareFudundae/d3dps/blob/master/assigned_challenges/005_d20-whole-nums.stl)  
+[definitely a pyramid](https://github.com/CareFudundae/d3dps/blob/master/assigned_challenges/005_definitely%20a%20pyramid.stl)  
+[sphere](https://github.com/CareFudundae/d3dps/blob/master/assigned_challenges/005_sphere.stl)  
