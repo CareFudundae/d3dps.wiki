@@ -15,4 +15,7 @@ contains stl files for d3dps printing challenges
 [D20](https://github.com/CareFudundae/d3dps/blob/master/assigned_challenges/005_d20-whole-nums.stl): difficulty scales with how it's oriented  
 [definitely a pyramid](https://github.com/CareFudundae/d3dps/blob/master/assigned_challenges/005_definitely%20a%20pyramid.stl): or is it?  
 [sphere](https://github.com/CareFudundae/d3dps/blob/master/assigned_challenges/005_sphere.stl): with or without support  
-[print in place nut and bolt](https://github.com/CareFudundae/d3dps/blob/master/assigned_challenges/005_print%20in%20place%20nut%20and%20bolt.stl): the master class
+[print in place nut and bolt](https://github.com/CareFudundae/d3dps/blob/master/assigned_challenges/005_print%20in%20place%20nut%20and%20bolt.stl): the master class  
+### 006: design/CAD something organic (and 3dprinter grading scale)  
+will post stl files later  
+[FDM assessment file and grading protocol](https://github.com/kickstarter/kickstarter-autodesk-3d/tree/master/FDM-protocol)
