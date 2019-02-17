@@ -19,3 +19,5 @@ contains stl files for d3dps printing challenges
 ### 006: design/CAD something organic (and 3dprinter grading scale)  
 will post stl files later  
 [FDM assessment file and grading protocol](https://github.com/kickstarter/kickstarter-autodesk-3d/tree/master/FDM-protocol)
+### 006: Chainmail / fabric print
+[chainmail](https://github.com/CareFudundae/d3dps/blob/master/assigned_challenges/007_chainmail_5x5.stl) as seen on [Thingiverse](https://www.thingiverse.com/thing:3290285)
